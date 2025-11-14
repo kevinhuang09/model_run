@@ -1,0 +1,3 @@
+Origin Data Feature Number = 72
+Remove Feature Number = 14
+Remained Data Feature Number = 58

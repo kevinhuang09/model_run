@@ -1,0 +1,7 @@
+1. set data path
+2. print the datadf shape[0]
+3. change binary feature + 0.1
+4. tune module
+5. load module
+6. do cross validation
+7. read test file

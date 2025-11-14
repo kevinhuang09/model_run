@@ -1,0 +1,14 @@
+,MCC,Model
+5,0.9764,Random Forest Classifier
+10,1,Random Forest Classifier
+15,1,Gradient Boosting Classifier
+20,0.9764,CatBoost Classifier
+25,1,Gradient Boosting Classifier
+30,0.9528,CatBoost Classifier
+35,0.9549,CatBoost Classifier
+40,0.9757,CatBoost Classifier
+45,1,Gradient Boosting Classifier
+50,0.9549,CatBoost Classifier
+55,0.9764,CatBoost Classifier
+60,0.9764,CatBoost Classifier
+65,0.9764,CatBoost Classifier

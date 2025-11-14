@@ -1,0 +1,15 @@
+,Model,Accuracy,AUC,Recall,Prec.,F1,Kappa,MCC,TT (Sec)
+nb,Naive Bayes,0.55,0.5672,0.8167,0.5756,0.6711,0.0381,-0.0061,0.006
+knn,K Neighbors Classifier,0.55,0.5555,0.8389,0.5577,0.6681,0.0419,0.0819,0.016
+lr,Logistic Regression,0.5375,0.545,0.8167,0.5548,0.6583,0.015,0.0116,0.52
+lda,Linear Discriminant Analysis,0.5375,0.5387,0.8167,0.5548,0.6583,0.015,0.0116,0.008
+ada,Ada Boost Classifier,0.5375,0.5386,0.8167,0.5548,0.6583,0.015,0.0116,0.03
+rf,Random Forest Classifier,0.5375,0.5286,0.7722,0.5622,0.6488,0.0263,0.016,0.072
+qda,Quadratic Discriminant Analysis,0.6125,0.5222,0.8389,0.6083,0.7014,0.1777,0.192,0.008
+catboost,CatBoost Classifier,0.575,0.5194,0.8389,0.5791,0.683,0.0998,0.1271,0.674
+mlp,MLP Classifier,0.5625,0.5037,0.7722,0.5791,0.6593,0.0876,0.0881,0.036
+et,Extra Trees Classifier,0.55,0.5036,0.75,0.5745,0.6479,0.0627,0.0557,0.068
+dt,Decision Tree Classifier,0.55,0.502,0.75,0.5745,0.6479,0.0627,0.0557,0.006
+gbc,Gradient Boosting Classifier,0.5625,0.4972,0.8167,0.5745,0.6716,0.0749,0.0947,1.082
+svm,SVM - Linear Kernel,0.525,0.0,0.7056,0.622,0.608,0.0089,0.0219,0.008
+ridge,Ridge Classifier,0.5375,0.0,0.8167,0.5548,0.6583,0.015,0.0116,0.528

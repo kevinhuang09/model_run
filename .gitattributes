@@ -1,0 +1,2 @@
+data/featureStat/first20/acct_transaction.csv filter=lfs diff=lfs merge=lfs -text
+mainProgram/logs.log filter=lfs diff=lfs merge=lfs -text
